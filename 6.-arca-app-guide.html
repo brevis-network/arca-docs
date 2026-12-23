@@ -35,7 +35,7 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-ed173353.js";
+            window.path_to_searchindex_js = "searchindex-bc096059.js";
         </script>
         <!-- Start loading toc.js asap -->
         <script src="toc-8098f96a.js"></script>
@@ -187,23 +187,23 @@
 <p>Click the button on App homepage to sign in or create your Arca account, then complete the process on the Contributor Dashboard in your browser.</p>
 <figure><img src="assets/Screenshot 2026-09-14 at 14.35.11 (1).png" alt="" width="563"><figcaption></figcaption></figure>
 <h2 id="record-ai-coding-sessions"><a class="header" href="#record-ai-coding-sessions">Record AI Coding Sessions</a></h2>
-<p>Record your AI coding sessions locally with Arca as you work with supported tools like Claude Code and Codex. Arca uses zkTLS to verify the authenticity of your AI interactions. Eligible sessions recorded with Arca and verified through zkTLS can earn <strong>up to 20× the standard reward</strong>, with the exact amount determined after review and verification.</p>
+<p>Record your AI coding sessions locally with Arca as you work with supported tools like Claude Code and Codex. Arca uses <a href="4.-core-concepts.html#zktls-verification">TEE-backed zkTLS</a> to verify the authenticity of your AI interactions. Eligible sessions recorded with Arca and verified through zkTLS can earn <strong>up to 20× the standard reward</strong>, with the exact amount determined after review and verification.</p>
 <figure><img src="assets/Screenshot 2026-12-21 at 21.06.45.png" alt="" width="563"><figcaption></figcaption></figure>
 <p>Select <em><strong>Record AI Sessions</strong></em> tab and click “<em>Start Recording”</em>, Arca enters recording mode. An orange indicator and a running timer appear next to the tab, showing that recording is active and how long it has been running.</p>
 <ol>
 <li>Launch Your AI Tools: select one or more supported AI coding tools directly from Arca, including <strong>Claude Desktop</strong>, <strong>Claude CLI</strong>, <strong>Codex Desktop</strong>, <strong>Codex CLI</strong>, and their respective <strong>VS Code extensions</strong>. Once you launch a tool through Arca, its button displays an orange indicator, confirming that recording is active and your AI coding interactions in that tool are being captured.</li>
 </ol>
-<p><strong>NOTE: Arca can only record sessions initiated through tools launched from the app. If a selected tool is already open, Arca will close and reopen it. Make sure to save your work beforehand.</strong></p>
+<p><strong>Note: Arca can only record sessions initiated through tools launched from the app. If a selected tool is already open, Arca will close and reopen it. Make sure to save your work beforehand.</strong></p>
 <ol start="2">
 <li>Work as Usual: continue coding as you normally would. Arca runs in the background, capturing your AI interactions and generating cryptographic proofs for zkTLS verification.</li>
-<li>Stop Recording and Verify: when you stop recording, Arca uses zkTLS to verify the exchanges between you and your AI tool. Open <em><strong>Upload Your Sessions</strong></em> to find your recordings alongside your existing sessions. Look for the <em>ZK verified</em> and <em>Up to 20× reward</em> badges under the session name and you choose which ones to upload using the standard upload process described in the following sections. Your recordings remain on your device unless you explicitly confirm the upload.</li>
+<li>Stop Recording to Save and Verify: when you stop recording, Arca uses zkTLS to verify the exchanges between you and your AI tool. Open <em><strong>Upload Your Sessions</strong></em> to find your recordings alongside your existing sessions. Look for the “<em>ZK verified</em>“and “<em>Up to 20× reward”</em> badges under the session name and you choose which ones to upload using the standard upload process described in the following sections. Your recordings remain on your device unless you explicitly confirm the upload.</li>
 </ol>
 <figure><img src="assets/Screenshot 2026-12-23 at 16.46.28.png" alt="" width="563"><figcaption></figcaption></figure>
 <figure><img src="assets/Screenshot 2026-12-21 at 21.04.04 (1).png" alt="" width="563"><figcaption></figcaption></figure>
-<p><strong>NOTE:</strong></p>
+<p><strong>Note:</strong></p>
 <ul>
 <li>You can use multiple supported tools during the same recording.</li>
-<li>Refer to the <a href="4.-core-concepts.html#eligible-ai-models">eligible models</a> to qualify for potential rewards.</li>
+<li>Use the <a href="4.-core-concepts.html#eligible-ai-models">eligible models</a> during your coding work to qualify for rewards.</li>
 <li>Monitor recording activity and status through the “<em>Activity Log”</em> at the bottom of the page.</li>
 </ul>
 <h2 id="find-claude-code-and-codex-sessions"><a class="header" href="#find-claude-code-and-codex-sessions">Find Claude Code and Codex Sessions</a></h2>
@@ -231,13 +231,18 @@
 <figure><img src="assets/Screenshot 2026-09-14 at 16.30.49 (1).png" alt=""><figcaption></figcaption></figure>
 <h2 id="import-claude-cowork-sessions"><a class="header" href="#import-claude-cowork-sessions">Import Claude Cowork Sessions</a></h2>
 <p>On the <em><strong>Claude Cowork</strong></em> tab, click “<em>Import From Claude Desktop”</em> (or “<em>Import New</em>”) to load your Cowork sessions. Arca lists sessions above the 50,000 <a href="4.-core-concepts.html#effective-tokens">effective token</a> threshold by default; choose “<em>Show all</em>” to view all sessions.</p>
-<p><strong>Note</strong>: Arca opens Claude Desktop to import Cowork sessions. </p>
+<figure><img src="assets/Screenshot 2026-12-23 at 17.24.12.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="assets/Screenshot 2026-09-14 at 18.29.00.png" alt="" width="563"><figcaption></figcaption></figure>
+<p><strong>Note</strong>: </p>
+<ul>
+<li>Arca opens Claude Desktop to import Cowork sessions. 
 <ul>
 <li>macOS: Arca will restart Claude Desktop if it’s already running, so make sure to finish any active work before importing.</li>
 <li>Windows: If Claude Desktop is already open, Arca will keep it running and import sessions in the background without interrupting your work.</li>
 </ul>
-<figure><img src="assets/Screenshot 2026-12-23 at 17.24.12.png" alt="" width="563"><figcaption></figcaption></figure>
-<figure><img src="assets/Screenshot 2026-09-14 at 18.29.00.png" alt="" width="563"><figcaption></figcaption></figure>
+</li>
+<li>In newer versions of Claude Desktop, Cowork has been merged to Chat, so Cowork sessions no longer have a dedicated identifier. Arca may be unable to detect and import some Cowork sessions.</li>
+</ul>
 <h2 id="upload-selected-sessions-and-get-quote"><a class="header" href="#upload-selected-sessions-and-get-quote">Upload Selected Sessions and Get Quote</a></h2>
 <p>Select the sessions you want to submit to Arca for reward evaluation, then click “<em>Upload Selected</em>”. Confirm the upload in the pop-up to get a quote range.</p>
 <p>You can optionally attach the repo or workspace each session was working in, which may raise the quote, or upload the session without one.</p>
