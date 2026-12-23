@@ -36,7 +36,7 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-bc096059.js";
+            window.path_to_searchindex_js = "searchindex-00e4f94e.js";
         </script>
         <!-- Start loading toc.js asap -->
         <script src="toc-8098f96a.js"></script>
@@ -267,6 +267,8 @@
 <p>A Repo Artifact is a snapshot of the repo or workspace an uploaded session worked in. It gives reviewers the code context to judge whether the session is relevant and useful. Attached repos must be private.</p>
 <h2 id="zktls-verification"><a class="header" href="#zktls-verification">zkTLS Verification</a></h2>
 <p>Arca uses TEE-backed zkTLS verification to establish the authenticity of recorded AI interactions. When you record a session through the Arca App, a Trusted Execution Environment (TEE) generates cryptographic proofs that help verify that the recorded responses came from supported AI providers. These proofs are matched against your session data and verified during submission.</p>
+<h2 id="reward-booster"><a class="header" href="#reward-booster">Reward Booster</a></h2>
+<p>Eligible sessions recorded with Arca and verified through zkTLS may earn <strong>up to 20× the standard reward</strong>, subject to final review and verification.</p>
 <h2 id="effective-tokens"><a class="header" href="#effective-tokens">Effective Tokens</a></h2>
 <p>Effective tokens are the cost-weighted token volume used to calculate Arca rewards. Only turns that used an eligible model count, with input, output and cache tokens weighted by their cost. The current effective token threshold is <strong>50,000 tokens</strong>, and sessions below this threshold are not eligible for rewards.</p>
 <h2 id="eligible-ai-models"><a class="header" href="#eligible-ai-models">Eligible AI Models</a></h2>
@@ -305,14 +307,14 @@
 <li>Effective interaction volume: The amount of meaningful AI activity in the session, measured using <a href="#effective-tokens">effective tokens</a>.</li>
 <li><a href="#contributor-reputation-score">Contributor reputation score</a>: GitHub account credibility and activity can contribute to the reward.</li>
 <li>Repo relevance: For supported coding sessions, attaching the matching repo or workspace can provide additional context and may increase the quote.</li>
-<li>Record your sessions and <a href="#zktls-verification">zkTLS verified</a>: Eligible sessions recorded with Arca and verified through zkTLS may earn up to 20× the standard reward, subject to final review and verification.</li>
+<li>Record your sessions and <a href="#zktls-verification">zkTLS verified</a>: Eligible sessions recorded with Arca and verified through zkTLS may earn a <a href="#reward-booster">reward booster</a>.</li>
 </ul>
 <div style="break-before: page; page-break-before: always;"></div>
 <h1 id="arca-app-guide"><a class="header" href="#arca-app-guide">Arca App Guide</a></h1>
 <p>With the Arca App, you can bring in AI coding sessions in two ways:</p>
 <ol>
 <li><a href="#find-claude-code-and-codex-sessions">Upload existing sessions</a>: Find eligible Claude Code and Codex sessions already saved on your device, or import Claude Cowork sessions from Claude Desktop.</li>
-<li><a href="#record-ai-coding-sessions">Record AI coding sessions</a>: Record coding sessions as you work. Eligible sessions recorded with Arca and verified through <a href="#zktls-verification">TEE-backed zkTLS</a> can qualify for up to 20× the standard reward.</li>
+<li><a href="#record-ai-coding-sessions">Record AI coding sessions</a>: Record coding sessions as you work. Eligible sessions recorded with Arca and verified through <a href="#zktls-verification">TEE-backed zkTLS</a> can qualify for a <a href="#reward-booster">reward booster</a>.</li>
 </ol>
 <p>Recorded and verified sessions can be found on your device and uploaded as usual. Choose which sessions to submit and optionally attach a matching repo or workspace. Arca anonymizes the selected data and generates a preliminary quote range.</p>
 <p>The Arca App is easy to use. Follow this guide to get started in a few steps.</p>
@@ -321,7 +323,7 @@
 <p>Click the button on App homepage to sign in or create your Arca account, then complete the process on the Contributor Dashboard in your browser.</p>
 <figure><img src="assets/Screenshot 2026-09-14 at 14.35.11 (1).png" alt="" width="563"><figcaption></figcaption></figure>
 <h2 id="record-ai-coding-sessions"><a class="header" href="#record-ai-coding-sessions">Record AI Coding Sessions</a></h2>
-<p>Record your AI coding sessions locally with Arca as you work with supported tools like Claude Code and Codex. Arca uses <a href="#zktls-verification">TEE-backed zkTLS</a> to verify the authenticity of your AI interactions. Eligible sessions recorded with Arca and verified through zkTLS can earn <strong>up to 20× the standard reward</strong>, with the exact amount determined after review and verification.</p>
+<p>Record your AI coding sessions locally with Arca as you work with supported tools like Claude Code and Codex. Arca uses <a href="#zktls-verification">TEE-backed zkTLS</a> to verify the authenticity of your AI interactions. Eligible sessions recorded with Arca and verified through zkTLS can qualify for a <a href="#reward-booster">reward booster</a>, with the exact amount determined after review and verification.</p>
 <figure><img src="assets/Screenshot 2026-12-21 at 21.06.45.png" alt="" width="563"><figcaption></figcaption></figure>
 <p>Select <em><strong>Record AI Sessions</strong></em> tab and click “<em>Start Recording”</em>, Arca enters recording mode. An orange indicator and a running timer appear next to the tab, showing that recording is active and how long it has been running.</p>
 <ol>
