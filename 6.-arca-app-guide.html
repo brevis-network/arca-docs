@@ -35,7 +35,7 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "searchindex-5b294685.js";
+            window.path_to_searchindex_js = "searchindex-ed173353.js";
         </script>
         <!-- Start loading toc.js asap -->
         <script src="toc-8098f96a.js"></script>
@@ -177,8 +177,8 @@
                         <h1 id="arca-app-guide"><a class="header" href="#arca-app-guide">Arca App Guide</a></h1>
 <p>With the Arca App, you can bring in AI coding sessions in two ways:</p>
 <ol>
-<li><strong>Upload existing sessions</strong>: Find eligible Claude Code and Codex sessions already saved on your device, or import Claude Cowork sessions from Claude Desktop.</li>
-<li><strong>Record as you work</strong>: Record AI coding sessions directly with Arca. Eligible sessions recorded with Arca and verified through zkTLS can qualify for up to 20× the standard reward.</li>
+<li><a href="6.-arca-app-guide.html#find-claude-code-and-codex-sessions">Upload existing sessions</a>: Find eligible Claude Code and Codex sessions already saved on your device, or import Claude Cowork sessions from Claude Desktop.</li>
+<li><a href="6.-arca-app-guide.html#record-ai-coding-sessions">Record AI coding sessions</a>: Record coding sessions as you work. Eligible sessions recorded with Arca and verified through <a href="4.-core-concepts.html#zktls-verification">TEE-backed zkTLS</a> can qualify for up to 20× the standard reward.</li>
 </ol>
 <p>Recorded and verified sessions can be found on your device and uploaded as usual. Choose which sessions to submit and optionally attach a matching repo or workspace. Arca anonymizes the selected data and generates a preliminary quote range.</p>
 <p>The Arca App is easy to use. Follow this guide to get started in a few steps.</p>
@@ -188,12 +188,30 @@
 <figure><img src="assets/Screenshot 2026-09-14 at 14.35.11 (1).png" alt="" width="563"><figcaption></figcaption></figure>
 <h2 id="record-ai-coding-sessions"><a class="header" href="#record-ai-coding-sessions">Record AI Coding Sessions</a></h2>
 <p>Record your AI coding sessions locally with Arca as you work with supported tools like Claude Code and Codex. Arca uses zkTLS to verify the authenticity of your AI interactions. Eligible sessions recorded with Arca and verified through zkTLS can earn <strong>up to 20× the standard reward</strong>, with the exact amount determined after review and verification.</p>
-<p>You stay in control — review your recorded sessions and choose which ones to upload. Nothing is uploaded or stored without your confirmation.</p>
+<figure><img src="assets/Screenshot 2026-12-21 at 21.06.45.png" alt="" width="563"><figcaption></figcaption></figure>
+<p>Select <em><strong>Record AI Sessions</strong></em> tab and click “<em>Start Recording”</em>, Arca enters recording mode. An orange indicator and a running timer appear next to the tab, showing that recording is active and how long it has been running.</p>
+<ol>
+<li>Launch Your AI Tools: select one or more supported AI coding tools directly from Arca, including <strong>Claude Desktop</strong>, <strong>Claude CLI</strong>, <strong>Codex Desktop</strong>, <strong>Codex CLI</strong>, and their respective <strong>VS Code extensions</strong>. Once you launch a tool through Arca, its button displays an orange indicator, confirming that recording is active and your AI coding interactions in that tool are being captured.</li>
+</ol>
+<p><strong>NOTE: Arca can only record sessions initiated through tools launched from the app. If a selected tool is already open, Arca will close and reopen it. Make sure to save your work beforehand.</strong></p>
+<ol start="2">
+<li>Work as Usual: continue coding as you normally would. Arca runs in the background, capturing your AI interactions and generating cryptographic proofs for zkTLS verification.</li>
+<li>Stop Recording and Verify: when you stop recording, Arca uses zkTLS to verify the exchanges between you and your AI tool. Open <em><strong>Upload Your Sessions</strong></em> to find your recordings alongside your existing sessions. Look for the <em>ZK verified</em> and <em>Up to 20× reward</em> badges under the session name and you choose which ones to upload using the standard upload process described in the following sections. Your recordings remain on your device unless you explicitly confirm the upload.</li>
+</ol>
+<figure><img src="assets/Screenshot 2026-12-23 at 16.46.28.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="assets/Screenshot 2026-12-21 at 21.04.04 (1).png" alt="" width="563"><figcaption></figcaption></figure>
+<p><strong>NOTE:</strong></p>
+<ul>
+<li>You can use multiple supported tools during the same recording.</li>
+<li>Refer to the <a href="4.-core-concepts.html#eligible-ai-models">eligible models</a> to qualify for potential rewards.</li>
+<li>Monitor recording activity and status through the “<em>Activity Log”</em> at the bottom of the page.</li>
+</ul>
 <h2 id="find-claude-code-and-codex-sessions"><a class="header" href="#find-claude-code-and-codex-sessions">Find Claude Code and Codex Sessions</a></h2>
-<p>After signing in, the Arca App shows <em><strong>Claude Code and Codex</strong></em> sessions found on your device that use <a href="4.-core-concepts.html#eligible-ai-models">eligible AI models</a>, along with each session’s coding tool, session start time, conversation rounds, and status. You can also click <em>“Import from Cursor”</em> to import eligible sessions created with Cursor Cloud Agent. Arca will use your existing Cursor sign-in; if you’re not already signed in, Arca will open Cursor and prompt you to sign in first.</p>
-<p>Arca lists sessions above the 50,000 <a href="4.-core-concepts.html#effective-tokens">effective token</a> threshold by default; choose “<em>Show all</em>” to view all sessions. You can refresh the list, search by session name, filter by coding tool or status, and sort by session start time or conversation rounds.</p>
+<p>After signing in, the Arca App shows <em><strong>Claude Code and Codex</strong></em> sessions found on your device that use <a href="4.-core-concepts.html#eligible-ai-models">eligible AI models</a>, along with each session’s coding tool, AI models used, session start time, conversation rounds, and status. </p>
+<p>You can also click <em>“Import from Cursor”</em> to import eligible sessions created with Cursor Cloud Agent. Arca will use your existing Cursor sign-in; if you’re not already signed in, Arca will open Cursor and prompt you to sign in first.</p>
+<p>Arca lists sessions above the 50,000 <a href="4.-core-concepts.html#effective-tokens">effective token</a> threshold by default; choose “<em>Show all</em>” to view all sessions. You can refresh the list, search by session name, filter by coding tool, AI model, session started time, or status, and sort by each column.</p>
 <p>You can also switch to the <em><strong>Claude Cowork</strong></em> tab to import and view Cowork sessions.</p>
-<figure><img src="assets/Screenshot 2026-10-12 at 13.23.10 (1).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="assets/Screenshot 2026-12-23 at 17.05.54.png" alt="" width="563"><figcaption></figcaption></figure>
 <p>Each session has one of four statuses:</p>
 <ul>
 <li>Eligible: The session meets the current upload requirements and can be selected. Eligibility does not guarantee a reward. If you want to exclude an eligible session from future uploads, you can click “…” to select “<em>Never upload this session”</em>.</li>
@@ -218,7 +236,7 @@
 <li>macOS: Arca will restart Claude Desktop if it’s already running, so make sure to finish any active work before importing.</li>
 <li>Windows: If Claude Desktop is already open, Arca will keep it running and import sessions in the background without interrupting your work.</li>
 </ul>
-<figure><img src="assets/截屏2026-09-14 18.35.13.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="assets/Screenshot 2026-12-23 at 17.24.12.png" alt="" width="563"><figcaption></figcaption></figure>
 <figure><img src="assets/Screenshot 2026-09-14 at 18.29.00.png" alt="" width="563"><figcaption></figcaption></figure>
 <h2 id="upload-selected-sessions-and-get-quote"><a class="header" href="#upload-selected-sessions-and-get-quote">Upload Selected Sessions and Get Quote</a></h2>
 <p>Select the sessions you want to submit to Arca for reward evaluation, then click “<em>Upload Selected</em>”. Confirm the upload in the pop-up to get a quote range.</p>
@@ -227,10 +245,10 @@
 <figure><img src="assets/Screenshot 2026-09-14 at 17.24.57.png" alt="" width="563"><figcaption></figcaption></figure>
 <h2 id="uploading-and-getting-quote"><a class="header" href="#uploading-and-getting-quote">Uploading and Getting Quote</a></h2>
 <p>After you confirm, Arca anonymizes and uploads your selected sessions. Each session shows its upload progress. Its quote range appears once the upload reaches 100% and the preliminary evaluation finishes.</p>
-<figure><img src="assets/Screenshot 2026-09-14 at 17.31.37.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="assets/Screenshot 2026-12-23 at 17.32.52.png" alt="" width="563"><figcaption></figcaption></figure>
 <p>Once uploaded sessions receive a quote range, confirm to submit them to Arca if you accept the quotes. Final review may take a few days, you can visit “<a href="7.-contributor-dashboard-guide.html#track-submissions">My Submissions</a>” on the Contributor Dashboard to track the status and view your final earnings.</p>
 <p>If you don’t accept a quote, you can withdraw the submission. The upload is deleted and Arca keeps nothing from withdrawn submissions.</p>
-<figure><img src="assets/Screenshot 2026-09-14 at 17.40.47.png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="assets/Screenshot 2026-12-23 at 17.50.59.png" alt="" width="563"><figcaption></figcaption></figure>
 <figure><img src="assets/Screenshot 2026-09-14 at 18.44.35.png" alt="" width="563"><figcaption></figcaption></figure>
 <p>If an upload is interrupted by a network error, your progress will be saved. Click “<em>Retry Upload</em>” to resume the upload.</p>
 <figure><img src="assets/image (2).png" alt="" width="563"><figcaption></figcaption></figure>
